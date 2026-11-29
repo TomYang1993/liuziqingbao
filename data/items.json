@@ -7,10 +7,13 @@
     "source": "American Bazaar",
     "kind": "news",
     "first_seen": "2026-11-29T01:24:32.158Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "H-1B"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "H-1B Update: Full List of Democrats Raising Concerns About Visa",
@@ -84,10 +87,13 @@
     "source": "Newsweek",
     "kind": "news",
     "first_seen": "2026-11-29T01:24:32.158Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "Democrats Plan to Target Supreme Court Citizens United Ruling",
@@ -193,10 +199,13 @@
     "source": "Newsweek",
     "kind": "news",
     "first_seen": "2026-11-29T01:24:32.158Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "US CPT ruling welcomed, but concerns over student confidence remain",
