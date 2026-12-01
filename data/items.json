@@ -8,9 +8,13 @@
     "kind": "news",
     "first_seen": "2026-12-01T02:38:13.537Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "F-1"
+    ],
+    "summary": "A federal court vacated DHS's rule that set fixed admission periods (ending \"duration of status\") for F, J, and I nonimmigrants, National Law Review reports.",
+    "ai": true,
+    "doc_type": "court",
+    "duplicate_of": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXZnb0stalhRdy1JbmRIZkpBNmhhYU5aN0M4VDNVRnBpVTVnU19QdGFYeHNqRWRISHozQ1lCbEFZbmc4RUV2UVhERmlYUmJpSGhGQzZhLXhKNFhsc2ZJZ2dDVWxXR19wZDg2Q2E5SnBjVTZMOVVVRHg1X3pVVHI0ZHNsUmQzVzQ0Smd1RHdQMjNsZkt6OWNTNkZpbXpFRGgxOUxiN3FJYm1WYkNaQ2RQbg?oc=5"
   },
   {
     "title": "DOL Proposes PERM Overhaul: Longer Recruitment, Layoff Restrictions, End to Schedule A",
@@ -21,9 +25,14 @@
     "kind": "news",
     "first_seen": "2026-12-01T02:38:13.537Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "PERM",
+      "I-140"
+    ],
+    "summary": "DOL's proposed PERM rule would lengthen required recruitment, add layoff-related restrictions on employers, and end further use of the Schedule A exemption, National Law Review reports.",
+    "ai": true,
+    "doc_type": "proposed rule",
+    "duplicate_of": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant"
   },
   {
     "title": "The 4-Year Ph.D. Is a Design Choice (opinion)",
@@ -33,10 +42,13 @@
     "source": "Inside Higher Ed",
     "kind": "news",
     "first_seen": "2026-12-01T02:38:13.537Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "H-1B visa program faces an uphill battle in the next Congress",
