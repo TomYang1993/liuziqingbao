@@ -8,9 +8,13 @@
     "kind": "news",
     "first_seen": "2026-12-04T01:13:44.871Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "I-140"
+    ],
+    "summary": "A DHS proposed rule to amend premium processing timeframes has cleared federal (OIRA) review, Fragomen reports, a procedural step toward formal publication that would affect faster-processing options for H-1B and other petitions.",
+    "ai": true,
+    "doc_type": "proposed rule"
   },
   {
     "title": "Hundreds of student asylum claims tied to some providers",
@@ -71,10 +75,13 @@
     "source": "Boundless",
     "kind": "news",
     "first_seen": "2026-12-04T01:13:44.871Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "F-1"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "The 4-Year Ph.D. Is a Design Choice (opinion)",
