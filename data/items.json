@@ -7,10 +7,13 @@
     "source": "Reuters",
     "kind": "news",
     "first_seen": "2026-12-04T23:20:56.555Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "court"
   },
   {
     "title": "ICE NYC lodges detainers with NYPD against illegal alien antisemitic vandals",
@@ -19,10 +22,13 @@
     "excerpt": "The detainers follow the defendants’ arrests on hate-crime-related charges stemming from a May vandalism spree that targeted Jewish institutions, a Holocaust survivor’s residence and other property in Queens.",
     "source": "ICE",
     "first_seen": "2026-12-04T23:20:56.636Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "press release"
   },
   {
     "title": "United States: DHS Proposal to Amend Premium Processing Timeframes Clears Federal Review",
@@ -132,10 +138,13 @@
     "source": "NPR",
     "kind": "news",
     "first_seen": "2026-12-04T23:20:56.555Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "H-1B"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "H-1B visa program faces an uphill battle in the next Congress",
