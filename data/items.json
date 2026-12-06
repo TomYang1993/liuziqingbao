@@ -8,9 +8,12 @@
     "kind": "news",
     "first_seen": "2026-12-06T01:46:50.105Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B"
+    ],
+    "summary": "The U.S. Department of Labor has launched an aggressive new audit campaign targeting H-1B visa sponsors, Newsweek reports.",
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "US judge to allow Harvard to examine motives behind EEOC hiring probe",
