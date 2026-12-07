@@ -87,10 +87,11 @@
     "source": "Newsweek",
     "kind": "news",
     "first_seen": "2026-12-07T08:36:18.704Z",
-    "relevant": true,
+    "relevant": false,
     "topics": [],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "DOJ Error Fuels Court Challenge Over Ilhan Omar Investigation",
