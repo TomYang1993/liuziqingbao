@@ -7,10 +7,13 @@
     "source": "Inside Higher Ed",
     "kind": "news",
     "first_seen": "2026-12-08T15:41:13.492Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "Feds To Investigate If US Workers Get A Shot At H-1B Jobs",
@@ -21,9 +24,13 @@
     "kind": "news",
     "first_seen": "2026-12-08T15:41:13.492Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B"
+    ],
+    "summary": "Federal officials are investigating whether U.S. workers are being given fair consideration for H-1B visa jobs, Law360 reports, as part of the Labor Department's crackdown on H-1B sponsors.",
+    "ai": true,
+    "doc_type": "other",
+    "duplicate_of": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSEpBaWltTXJkZDJQVTh2ckVVRkI4cnJCTUV6UDRXWXNJZG5nckdoWGJfeUdycGZyNTVhOEx6elJMNmJINVlYUlg0elBLZHdjdWNpelNubW1tRkhrV3NFN1hMVWxpWWNRNk9lNDBQUFFtM2tGWWtWa3JBQjNFdjNwQlpOREhmaWtrQWprdDRfTjM0bzA0UjZVelFtSGo?oc=5"
   },
   {
     "title": "Evaluating Curricular Practical Training (CPT) Policies: What Campuses Should Know",
@@ -160,10 +167,13 @@
     "source": "Newsweek",
     "kind": "news",
     "first_seen": "2026-12-08T15:41:13.492Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "United States: DHS Proposal to Amend Premium Processing Timeframes Clears Federal Review",
