@@ -7,10 +7,13 @@
     "source": "National Law Review",
     "kind": "news",
     "first_seen": "2026-12-09T18:03:30.832Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "PERM"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "United States: DOL Final Rule on Prevailing Wages Clears OMB Review",
@@ -21,22 +24,28 @@
     "kind": "news",
     "first_seen": "2026-12-09T18:03:30.832Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "PERM"
+    ],
+    "summary": "DOL's final rule revising prevailing wage calculations used for H-1B and PERM green card cases has cleared White House OMB review, moving it a step closer to publication, Fragomen reports.",
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Immigrant Petition for Alien Workers",
     "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24992/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
     "published": "2026-12-09",
     "excerpt": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-    "doc_type": "Notice",
+    "doc_type": "other",
     "source": "Federal Register",
     "first_seen": "2026-12-09T18:03:28.276Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "I-140"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true
   },
   {
     "title": "In-N-Out ordered to pay $21.1 million in disability lawsuit",
@@ -62,10 +71,13 @@
     "source": "Newsweek",
     "kind": "news",
     "first_seen": "2026-12-09T18:03:30.832Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "H-1B"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "Where International Education Stands Going Into 2027",
