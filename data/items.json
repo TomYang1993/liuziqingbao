@@ -8,9 +8,14 @@
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "PERM"
+    ],
+    "summary": "The U.S. Department of Labor issued a final rule raising required prevailing wages, roughly doubling the entry-level pay floor percentile used for H-1B wage levels, Fortune reports.",
+    "ai": true,
+    "doc_type": "final rule",
+    "duplicate_of": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUnN1VFl6YWU3a082VEJORl9qTzE5TEZMcVc2Nm9uSFEyMnNrWUUySXg5V3VKYzBNQ3BPVTBfRGVtaXRrQWpLV0staFhaR1JyMGRFbkhhZldfbGVGbU8wMW9YMkhBcnYtOG0xQkZXMWFPMmNKdUxsUThyVzBkMnREcFZtaVdXNl9XSmFzbHNkUTBJSTUyTlpjZVduZHlnYkxmN2R6X1ZhaXMwRWNuTzVJZ0tlOA?oc=5"
   },
   {
     "title": "US Firms Face Higher Costs as New Rules Hike H-1B Workers’ Wages",
@@ -21,9 +26,14 @@
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "PERM"
+    ],
+    "summary": "Bloomberg reports that the Labor Department's newly finalized prevailing wage rule will raise required wage levels for H-1B workers, increasing costs for employers sponsoring them.",
+    "ai": true,
+    "doc_type": "final rule",
+    "duplicate_of": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUnN1VFl6YWU3a082VEJORl9qTzE5TEZMcVc2Nm9uSFEyMnNrWUUySXg5V3VKYzBNQ3BPVTBfRGVtaXRrQWpLV0staFhaR1JyMGRFbkhhZldfbGVGbU8wMW9YMkhBcnYtOG0xQkZXMWFPMmNKdUxsUThyVzBkMnREcFZtaVdXNl9XSmFzbHNkUTBJSTUyTlpjZVduZHlnYkxmN2R6X1ZhaXMwRWNuTzVJZ0tlOA?oc=5"
   },
   {
     "title": "United States: DOL Prevailing Wage Increase to Take Effect in February 2027",
@@ -34,9 +44,13 @@
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "PERM"
+    ],
+    "summary": "DOL's final rule raising prevailing wage requirements for H-1B and PERM cases has been issued and is set to take effect in February 2027, Fragomen reports.",
+    "ai": true,
+    "doc_type": "final rule"
   },
   {
     "title": "Appeals Court Doubts Trump’s Immigration Judge Firing Power (1)",
@@ -46,10 +60,13 @@
     "source": "Bloomberg",
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "court"
   },
   {
     "title": "Trump $100,000 H-1B Immigration Fee Harmed Top Medical Schools",
@@ -59,10 +76,13 @@
     "source": "Forbes",
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "H-1B"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "The MLB Lockout and Its Legal Implications Off the Field",
@@ -72,10 +92,13 @@
     "source": "National Law Review",
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "other"
   },
   {
     "title": "Supreme Court Weighs Trump’s Third-Country Deportations (1)",
@@ -85,10 +108,13 @@
     "source": "Bloomberg",
     "kind": "news",
     "first_seen": "2026-12-11T05:58:52.555Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "court"
   },
   {
     "title": "DOL Proposes ESG and PERM Changes, Finalizes Contractor Rule",
