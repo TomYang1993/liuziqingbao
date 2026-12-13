@@ -209,9 +209,14 @@
     "kind": "news",
     "first_seen": "2026-12-13T08:44:14.945Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "PERM"
+    ],
+    "summary": "Bloomberg reports that DOL's final rule significantly raises required wage levels for H-1B workers, by tens of thousands of dollars in many cases, affecting employers sponsoring H-1B visa holders.",
+    "ai": true,
+    "doc_type": "final rule",
+    "duplicate_of": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
   },
   {
     "title": "Appeals Court Doubts Trump’s Immigration Judge Firing Power (1)",
