@@ -8,9 +8,14 @@
     "kind": "news",
     "first_seen": "2026-12-14T03:51:38.801Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B",
+      "PERM"
+    ],
+    "summary": "The Department of Labor finalized a rule raising how prevailing wages are calculated for H-1B and PERM/green-card sponsorship filings, National Law Review reports.",
+    "ai": true,
+    "doc_type": "final rule",
+    "duplicate_of": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
   },
   {
     "title": "DOL Raises Prevailing Wage Levels for PERM, H-1B Visas, and Other Employment-Based Filings",
@@ -417,9 +422,13 @@
     "kind": "news",
     "first_seen": "2026-12-14T03:51:38.801Z",
     "relevant": true,
-    "topics": [],
-    "summary": null,
-    "ai": false
+    "topics": [
+      "H-1B"
+    ],
+    "summary": "Federal officials are investigating whether U.S. workers get fair consideration for jobs before employers hire H-1B visa workers, Law360 reports.",
+    "ai": true,
+    "doc_type": "other",
+    "duplicate_of": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdm9PUEtJWGdxNnpVRTFTbTFpUEw4TVQ1aTUweEQzbjdyNzVwcmhnUk1HNHp0NWdpcWRXZGd3d0FBanpGV0JvYmhSb1RyZjF3ZkVJZklnZ3c0Wl9qSG9XZmhWejJnYWdEamRCQjFSc21FM2hyRkwyWGVIR0ZLM045WU9uX3UtVk5raWpNbHpxRUx5NmxyZWlpWnNZOTUzekVHM281MTZPVEdUNU9raGRZanB0TXBwZkhTVDFSN3hwdFRvTllJenltN1QwYzZ3d9IBckFVX3lxTE5rNTFtd1Vkam1Pb3EyMlh4bDVfeTg3NzlOVkRmSWFHSDlmcU1kcmdCSUg4WEI1ZUY4cmVBUTRZUkdaZ1ZFMWNSeFRwd2RNRmxXemR3RXJRbTE5V1FlYzBoSy1OYVAwZFlpMlZiYXZqbDJnQQ?oc=5"
   },
   {
     "title": "Feds To Investigate If US Workers Get A Shot At H-1B Jobs",
@@ -446,10 +455,13 @@
     "source": "Bloomberg",
     "kind": "news",
     "first_seen": "2026-12-14T03:51:38.801Z",
-    "relevant": true,
-    "topics": [],
+    "relevant": false,
+    "topics": [
+      "Other"
+    ],
     "summary": null,
-    "ai": false
+    "ai": true,
+    "doc_type": "court"
   },
   {
     "title": "Evaluating Curricular Practical Training (CPT) Policies: What Campuses Should Know",
