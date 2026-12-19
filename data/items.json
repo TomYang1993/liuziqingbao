@@ -1,11 +1,63 @@
 [
   {
+    "title": "Trump’s Foreign Student Ban Sent Back to Judge for Fresh Review",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUE0Y0FkS3JGdjQzQmRzWmhIZktEdHE2dXkyREJuMzVRcmJyams1YmJBSkhhOEVnZTlEWVFDdGxuVjROU3AzcVBNM2tSNWd3anZ4Q25MWk5QdFQxWko2R1RVbHY0Y3U2RTNyTnlBTldkMjJ4SFlTZmsxcnZoZ0NiWE9fZ3c5OE4weEpDandtSWNHOUNhMUdfX3l5aTBFX0hURG5VeUhnWFowOUYxUWNiSThERXI?oc=5",
+    "published": "2026-12-18T23:35:34.000Z",
+    "excerpt": "",
+    "source": "Bloomberg",
+    "kind": "news",
+    "first_seen": "2026-12-19T05:28:28.951Z",
+    "relevant": true,
+    "topics": [],
+    "summary": null,
+    "ai": false
+  },
+  {
+    "title": "Feds finalize increased pay rates for H-1B visa holders, other foreign workers",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUkl4OVZvV2QyUURFUHliOFVfNnRESXlFN2RjczhOV3dYUWRVOHVRaFNBVVVvR25ub05nQ0Z5T1VnbzVQYmhERjcwaWlVb2RiSDJLWG9CTTBXTmtycGZXWndGMTh3Y2dFejN3QjJyS2xzeHQyOXQzWmhqaEk3Z2oxcU9qbnVndVUzRHBOVEVqeE4taE1FektaLWpMYmFxMlpfRXI4VWN6Yml5V0tHaGo2VHl5Z29Mdzg?oc=5",
+    "published": "2026-12-18T23:26:53.000Z",
+    "excerpt": "",
+    "source": "Higher Ed Dive",
+    "kind": "news",
+    "first_seen": "2026-12-19T05:28:28.951Z",
+    "relevant": true,
+    "topics": [],
+    "summary": null,
+    "ai": false
+  },
+  {
+    "title": "Appeals Court Dismisses Harvard International Students Case",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mLXdnSjNSLTlYVkgtNi1maUpOcnJlNEtpa0JqZ3ppdnVGZ0xqcTBfQ0c0TkFDT1VGSTh3MGRWREhyUXVoNTJRMWdOTHdxbnJNUl9Fc3paaUZxQXd0alk0SmlVWkRsQ0ZSb1BFTXFXaVdsdDRXLU9WQ2wxRkNvUQ?oc=5",
+    "published": "2026-12-18T23:15:26.000Z",
+    "excerpt": "",
+    "source": "New York Times",
+    "kind": "news",
+    "first_seen": "2026-12-19T05:28:28.951Z",
+    "relevant": true,
+    "topics": [],
+    "summary": null,
+    "ai": false
+  },
+  {
     "title": "HSI, interagency partners conduct STEM OPT compliance operation in National Capital Region",
     "url": "https://www.ice.gov/news/releases/hsi-interagency-partners-conduct-stem-opt-compliance-operation-national-capital",
     "published": "2026-12-18T19:00:41.000Z",
     "excerpt": "Homeland Security Investigations, in coordination with HSI's Student and Exchange Visitor Program, U.S. Citizenship and Immigration Services’ Fraud Detection and National Security Directorate, including the Criminal Investigative Division, the U.S. Department of State's Diplomatic Security Service, the U.S. Department of Labor’s Office of Inspector General and other interagency partners, conducted a coordinated compliance operation involving employers participating in the Science, Technology, Engineering and Mathematics Optional Practical Training program.",
     "source": "ICE",
     "first_seen": "2026-12-18T20:38:00.880Z",
+    "relevant": true,
+    "topics": [],
+    "summary": null,
+    "ai": false
+  },
+  {
+    "title": "Federal Court Vacates DHS Rule That Would Have Ended Duration of Status for F-1 Students",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbGhCQVVVOVN2WlM3RThiSWdIbWNOSUxKa0xwZ1FlUk80NFkwdDRFeE9mTEd0ZFNHRjhKQ1pNMENLN3BLX2JlelpPOXNwRGt1d1JHc1oxcDYyaTI1WmZ4TlgwSkpkSVVLd2c5WTh2R09XRy1MSkpmeTFOYnRBOFJnVDFNYV82NjVFU201dWFZcEZVMVRKbzAtQ19pWWljMVBmTkZ6Uy0wLWs0Sk0zbnfSAbMBQVVfeXFMTl8tLUxtQkJlN05TUV9obkFFbks2NDRrWUZ1dG8wcGhRdGxldmpvWXZ4d2dacjRVb2x3c1hLZTBXZC1PdHhySHNianBqblBHUzlPLWZUR1hvMUxWQndpWC1LNEpyRGpUbTZFRzl5MWp2Q3R2VmdJUW5RMHp4aF9pZzVyOElvWjEwTEpPQlFoRG1GbGtCcUxLblNhV1B3NjdfaGZCaGxiczdmSVlrLXJtdXVOTm8?oc=5",
+    "published": "2026-12-18T18:13:18.000Z",
+    "excerpt": "",
+    "source": "National Law Review",
+    "kind": "news",
+    "first_seen": "2026-12-19T05:28:28.951Z",
     "relevant": true,
     "topics": [],
     "summary": null,
@@ -275,6 +327,19 @@
     "ai": true,
     "doc_type": "final rule",
     "duplicate_of": "https://www.federalregister.gov/documents/2026/12/11/2026-25225/improving-wage-protections-for-the-temporary-and-permanent-employment-of-certain-foreign-nationals"
+  },
+  {
+    "title": "US Labor Department suspends Kroger green card applications, investigates foreign hiring",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd25JaWMxTFd0YnFTRElMOE1nYjNxN1BCRm56QjBrNkhaLUdfY092aW12R3U1TW1IaktKUHY1VEJiNG1vUTFxVXFfMVZYaFVRNnRUZkFOYzFVRjJweTV0dV9LUmF0MlI2TFN1MGpPVkdleGU1YUdZUGJvWjhLVWtpZWh6YVEtQlZEdEkxMFFpcTVTYlBsT2hfdktlbGNLZkhWOC1IdVBuUkllbFNQWGVYUFZDa1ZJZk9USGFkNGdJckFsSlRnYVhhVnZiYldqZw?oc=5",
+    "published": "2026-12-12T07:04:57.000Z",
+    "excerpt": "",
+    "source": "Reuters",
+    "kind": "news",
+    "first_seen": "2026-12-19T05:28:28.951Z",
+    "relevant": true,
+    "topics": [],
+    "summary": null,
+    "ai": false
   },
   {
     "title": "DOL Raises Prevailing Wage Levels for PERM, H-1B Visas, and Other Employment-Based Filings",
